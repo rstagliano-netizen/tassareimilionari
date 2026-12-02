@@ -121,6 +121,9 @@ def main():
     by_name = {g["nome"]: g for g in GRAFICHE}
     voci, agganci = [], []
     for data, key, nome, alt, hook, cap in POST:
+        if "_lap_" in nome and not (ROOT / "dicembre" / "foto" / f"{nome}_foto.png").exists():
+            print("SALTATO, manca la foto:", nome)  # regola del 27/11: niente lapidari senza foto di sfondo
+            continue
         g = by_name[nome]
         n = len(g.get("slide") or [g])
         files = [f"{nome}.png"] if n == 1 else [f"{nome}_{i}.png" for i in range(1, n + 1)]
