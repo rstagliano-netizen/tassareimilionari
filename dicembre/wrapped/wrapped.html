@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;width:1080px}
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;background:#0b0b0f;color:#fbf8ee;font-family:'DM Sans',sans-serif;margin-bottom:20px}
+.bg{position:absolute;inset:-120px;filter:blur(70px) saturate(1.25)}
+.b{position:absolute;border-radius:50%}
+.ring{position:absolute;border-radius:50%;border-style:solid;filter:blur(18px)}
+.grain{position:absolute;inset:0;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.top{position:absolute;left:84px;top:78px;font-family:'DejaVu Sans Mono',monospace;font-weight:bold;font-size:24px;letter-spacing:1px;color:#fbf8ee}
+.num{position:absolute;right:70px;top:62px;background:rgba(0,0,0,.45);border-radius:40px;padding:10px 26px;font-size:34px;font-family:'Inter Display';font-weight:500}
+.foot{position:absolute;left:84px;bottom:66px;font-family:'Inter Display';font-weight:700;font-size:22px;letter-spacing:4px}
+.arrow{position:absolute;right:84px;bottom:56px}
+.c{position:absolute;left:0;right:0;text-align:center;padding:0 80px}
+.h{font-family:'Inter Display';font-weight:900;letter-spacing:-3px;line-height:.92}
+.script{font-family:'Playfair Display',serif;font-style:italic;font-weight:700}
+.src{position:absolute;left:84px;right:84px;bottom:130px;text-align:center;font-size:24px;opacity:.85}
+.glow{text-shadow:0 0 28px currentColor}
+.card{position:absolute;width:400px;height:450px;border-radius:34px 34px 34px 34px;padding:34px 34px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.card .holo{position:absolute;inset:0;background:linear-gradient(135deg,#f6e7a8 0%,#c9b6ff 22%,#6f5bff 45%,#4b2fd0 60%,#9fd8ff 85%,#f9f1d0 100%)}
+.card .inner{position:absolute;inset:14px;border-radius:24px;background:linear-gradient(170deg,rgba(120,90,255,.15),rgba(60,30,180,.85) 55%,rgba(30,15,110,.95))}
+.card .tag{position:absolute;right:20px;top:36px;writing-mode:vertical-rl;font-family:'Inter Display';font-weight:900;font-size:22px;letter-spacing:1px;color:#120a40}
+.card .big{position:absolute;left:40px;top:40px;font-family:'Inter Display';font-weight:900;font-size:128px;letter-spacing:-5px;line-height:1}
+.card .lab{position:absolute;left:40px;right:60px;top:220px;font-family:'Inter Display';font-weight:800;font-size:42px;line-height:1.02;letter-spacing:-1px}
+.card .line{position:absolute;left:40px;right:60px;top:330px;border-top:2px solid rgba(255,255,255,.55)}
+.card .sub{position:absolute;left:40px;right:50px;top:346px;font-size:26px;line-height:1.15;font-weight:500}
+.row{display:flex;align-items:center;gap:34px;margin-bottom:46px;text-align:left}
+.rk{font-family:'Inter Display';font-weight:900;font-size:120px;letter-spacing:-5px;width:170px;line-height:1}
+.nm{font-family:'Inter Display';font-weight:900;font-size:56px;letter-spacing:-1.5px;line-height:1}
+.ds{font-size:30px;margin-top:8px;opacity:.9}
+.bar{height:130px;border-radius:65px;display:flex;align-items:center;padding:0 40px;font-family:'Inter Display';font-weight:900;font-size:72px}
+.tcard{position:absolute;width:445px;min-height:420px;border-radius:30px;padding:30px 32px 34px;background:rgba(255,255,255,.09);border:2px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);text-align:left}
+.tcard .pl{font-family:'Inter Display';font-weight:900;font-size:58px;letter-spacing:-1.5px;line-height:1}
+.tcard .tx{font-size:33px;line-height:1.22;margin-top:14px;border-top:2px solid rgba(255,255,255,.4);padding-top:14px}
+.tcard .em{font-size:64px;line-height:1;margin-bottom:10px}
+</style></head><body>
+
+<!-- SVG arrow reused -->
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="arr" viewBox="0 0 330 40"><path d="M4 22 C 90 30, 220 30, 300 22" stroke="#fbf8ee" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M285 8 L318 22 L285 36" stroke="#fbf8ee" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<!-- 1 COVER -->
+<section class="s" id="s1">
+ <div class="bg" style="filter:blur(22px) saturate(1.3)">
+  <div class="ring" style="left:-200px;top:40px;width:1400px;height:700px;border-width:70px;border-color:#2f7bff;transform:rotate(-12deg)"></div>
+  <div class="ring" style="left:-160px;top:110px;width:1320px;height:600px;border-width:40px;border-color:#ff5a2a;transform:rotate(-12deg)"></div>
+  <div class="ring" style="left:-120px;top:170px;width:1240px;height:500px;border-width:30px;border-color:#2fd37a;transform:rotate(-12deg)"></div>
+  <div class="ring" style="left:-100px;top:850px;width:1500px;height:900px;border-width:80px;border-color:#2f7bff;transform:rotate(18deg)"></div>
+  <div class="ring" style="left:-60px;top:920px;width:1420px;height:800px;border-width:40px;border-color:#ff5a2a;transform:rotate(18deg)"></div>
+  <div class="ring" style="left:-20px;top:990px;width:1340px;height:700px;border-width:30px;border-color:#9fe6ff;transform:rotate(18deg)"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div>
+ <div class="c" style="top:470px">
+  <div class="script" style="font-size:78px;margin-bottom:6px;transform:rotate(-4deg)">Facciamo i conti</div>
+  <div class="h" style="font-size:150px">La patrimoniale<br>2026 Wrapped</div>
+  <div style="font-size:40px;margin-top:40px;font-weight:500">Il tuo anno in disuguaglianza</div>
+ </div>
+ <div class="foot">@RSTAGLIANO</div>
+ <svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 2 TOTAL -->
+<section class="s" id="s2">
+ <div class="bg">
+  <div class="b" style="left:300px;top:150px;width:600px;height:600px;background:#3a2a8a;opacity:.7"></div>
+  <div class="b" style="left:100px;top:1150px;width:1100px;height:380px;background:#6a3cff"></div>
+  <div class="b" style="left:350px;top:1220px;width:500px;height:160px;background:#b8ff3a"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">2/11</div>
+ <div class="c" style="top:300px;color:#d6ff6a">
+  <div style="font-family:'Inter Display';font-weight:700;font-size:44px;color:#fbf8ee;margin-bottom:24px">Quest'anno i miliardari italiani<br>hanno accumulato</div>
+  <div class="h glow" style="font-size:210px;letter-spacing:-8px">483,9</div>
+  <div class="h glow" style="font-size:72px;letter-spacing:-2px;margin-top:10px">miliardi di dollari</div>
+  <div style="font-family:'Inter Display';font-weight:500;font-size:46px;margin-top:56px;line-height:1.15" class="glow">Record. Un anno fa<br>erano 339.</div>
+  <div style="font-size:30px;margin-top:40px;color:#fbf8ee;line-height:1.3">Sono 90, sedici più del 2025.<br>L'Italia è sesta al mondo per numero di miliardari.</div>
+ </div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 3 TOP ARTISTS -->
+<section class="s" id="s3">
+ <div class="bg">
+  <div class="b" style="left:-200px;top:-200px;width:900px;height:700px;background:#ff3d8b"></div>
+  <div class="b" style="left:700px;top:500px;width:700px;height:700px;background:#ff8a00"></div>
+  <div class="b" style="left:-100px;top:1100px;width:800px;height:500px;background:#7a2cff"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">3/11</div>
+ <div class="c" style="top:170px;text-align:left;padding:0 84px">
+  <div class="h" style="font-size:96px;margin-bottom:70px">I tuoi artisti<br>più ricchi del 2026</div>
+  <div class="row"><div class="rk">01</div><div><div class="nm">Giancarlo Devasini</div><div class="ds"><b>89,3 mld $</b> · genere: criptovalute (Tether)</div></div></div>
+  <div class="row"><div class="rk">02</div><div><div class="nm">Giovanni Ferrero</div><div class="ds"><b>48,8 mld $</b> · genere: crema spalmabile</div></div></div>
+  <div class="row"><div class="rk">03</div><div><div class="nm">Andrea Pignataro</div><div class="ds"><b>42,6 mld $</b> · genere: software finanziario</div></div></div>
+  <div style="margin-top:40px;background:rgba(0,0,0,.4);border-radius:26px;padding:30px 34px;font-size:32px;line-height:1.25">Per la prima volta dal 2007 il numero uno <b>non si chiama Ferrero</b>. Avvicendamento in vetta, non alla cassa.</div>
+ </div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 4 BANKITALIA -->
+<section class="s" id="s4">
+ <div class="bg">
+  <div class="b" style="left:-150px;top:200px;width:800px;height:800px;background:#0f8f6a"></div>
+  <div class="b" style="left:600px;top:-100px;width:700px;height:600px;background:#2f7bff"></div>
+  <div class="b" style="left:500px;top:1000px;width:800px;height:600px;background:#18e0c0"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">4/11</div>
+ <div class="c" style="top:190px;text-align:left;padding:0 84px">
+  <div class="h" style="font-size:104px">Le tue statistiche<br>di ascolto</div>
+  <div style="font-size:36px;margin-top:30px;line-height:1.25">Chi si è preso la ricchezza delle famiglie italiane:</div>
+  <div style="margin-top:70px;font-family:'Inter Display';font-weight:700;font-size:42px">Il 10% più ricco</div>
+  <div class="bar" style="margin-top:16px;width:900px;background:#d6ff6a;color:#0b0b0f">60,6%</div>
+  <div style="margin-top:60px;font-family:'Inter Display';font-weight:700;font-size:42px">La metà più povera</div>
+  <div class="bar" style="margin-top:16px;width:290px;background:#fbf8ee;color:#0b0b0f">7,2%</div>
+  <div style="margin-top:80px;font-size:42px;line-height:1.25">Metà delle famiglie si spartisce il <b>7,2%</b>.<br>Più o meno il volume del sottofondo.</div>
+ </div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 5 OXFAM 91% -->
+<section class="s" id="s5">
+ <div class="bg">
+  <div class="b" style="left:150px;top:100px;width:900px;height:900px;background:#2a0d5c"></div>
+  <div class="b" style="left:-200px;top:1050px;width:900px;height:500px;background:#ff3d8b"></div>
+  <div class="b" style="left:650px;top:1100px;width:700px;height:500px;background:#ff8a00"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">5/11</div>
+ <div class="c" style="top:300px;color:#ff9ad0">
+  <div class="h glow" style="font-size:330px;letter-spacing:-14px">91%</div>
+  <div class="h glow" style="font-size:64px;letter-spacing:-1.5px;line-height:1.05;margin-top:20px">della ricchezza in più degli ultimi 15 anni è andato al 5% delle famiglie</div>
+  <div style="font-family:'Inter Display';font-weight:500;font-size:44px;margin-top:60px;color:#fbf8ee">Agli altri, il ritornello:<br>«non ci sono soldi».</div>
+ </div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 6 FANS (cards) -->
+<section class="s" id="s6">
+ <div class="bg">
+  <div class="b" style="left:-100px;top:1150px;width:1300px;height:400px;background:#3a3a46"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">6/11</div>
+ <div class="h" style="position:absolute;left:84px;top:140px;font-size:90px;z-index:5">I fan della<br>patrimoniale</div>
+ <div class="card" style="left:100px;top:350px;transform:rotate(-8deg)"><div class="holo"></div><div class="inner"></div><div class="tag">2026 WRAPPED</div>
+  <div class="big" style="font-size:98px;letter-spacing:-4px;top:52px">68,6%</div><div class="lab">degli italiani</div><div class="line"></div><div class="sub">favorevoli a una tassa sui grandi patrimoni</div></div>
+ <div class="card" style="left:560px;top:345px;transform:rotate(6deg)"><div class="holo"></div><div class="inner"></div><div class="tag">2026 WRAPPED</div>
+  <div class="big" style="font-size:98px;letter-spacing:-4px;top:52px">82,7%</div><div class="lab">elettori del Pd</div><div class="line"></div><div class="sub">favorevoli</div></div>
+ <div class="card" style="left:130px;top:790px;transform:rotate(5deg)"><div class="holo"></div><div class="inner"></div><div class="tag">2026 WRAPPED</div>
+  <div class="big" style="font-size:98px;letter-spacing:-4px;top:52px">61,1%</div><div class="lab">elettori della Lega</div><div class="line"></div><div class="sub">favorevoli anche loro</div></div>
+ <div class="card" style="left:580px;top:780px;transform:rotate(-7deg)"><div class="holo" style="background:linear-gradient(135deg,#ffe2a8,#ff7ab8 40%,#ff3d6e 60%,#ffd1e6)"></div><div class="inner" style="background:linear-gradient(170deg,rgba(255,90,150,.2),rgba(170,20,80,.9) 55%,rgba(90,10,50,.95))"></div><div class="tag">2026 WRAPPED</div>
+  <div class="big">12%</div><div class="lab">teme di doverla pagare</div><div class="line"></div><div class="sub">Spoiler: toccherebbe lo 0,1%</div></div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 7 TORMENTONE -->
+<section class="s" id="s7">
+ <div class="bg">
+  <div class="b" style="left:-200px;top:-150px;width:1000px;height:700px;background:#1d4dff"></div>
+  <div class="b" style="left:600px;top:400px;width:700px;height:700px;background:#00c2ff"></div>
+  <div class="b" style="left:-150px;top:1000px;width:900px;height:600px;background:#6a3cff"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">7/11</div>
+ <div class="c" style="top:200px;text-align:left;padding:0 84px">
+  <div style="font-family:'DejaVu Sans Mono',monospace;font-weight:bold;font-size:28px;letter-spacing:2px;opacity:.9">IL TUO TORMENTONE DELL'ANNO</div>
+  <div style="display:flex;gap:40px;align-items:center;margin-top:50px">
+   <div style="width:250px;height:250px;border-radius:24px;background:linear-gradient(135deg,#d6ff6a,#18e0c0);display:flex;align-items:center;justify-content:center;font-family:'Inter Display';font-weight:900;font-size:130px;color:#0b0b0f">▶</div>
+   <div><div style="font-size:30px;opacity:.85">In loop dall'8 novembre 2025</div><div class="nm" style="font-size:52px;margin-top:10px">Giorgia Meloni</div></div>
+  </div>
+  <div class="h" style="font-size:104px;margin-top:70px;letter-spacing:-3.5px">«Con la destra al governo mai una patrimoniale»</div>
+  <div style="margin-top:60px;background:rgba(0,0,0,.4);border-radius:26px;padding:30px 34px;font-size:32px;line-height:1.25"><b>Feat.</b> il campo largo, che a fine novembre era ancora alla ricerca dell'accordo sulla soglia. Fumata nera.</div>
+ </div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 8 WORLD TOUR -->
+<section class="s" id="s8">
+ <div class="bg">
+  <div class="b" style="left:-150px;top:300px;width:700px;height:700px;background:#ff5a2a"></div>
+  <div class="b" style="left:650px;top:-100px;width:700px;height:600px;background:#ff3d8b"></div>
+  <div class="b" style="left:500px;top:1000px;width:800px;height:600px;background:#ffb800"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">8/11</div>
+ <div class="h" style="position:absolute;left:84px;top:150px;font-size:96px">Il tour mondiale</div>
+ <div class="tcard" style="left:84px;top:320px"><div class="em">🇺🇸</div><div class="pl">California</div><div class="tx">Tassa del 5% una tantum sui miliardari: bocciata col 52% di no. Ma il <b>48%</b> ha votato sì.</div></div>
+ <div class="tcard" style="left:551px;top:320px"><div class="em">💸</div><div class="pl">Sergey Brin</div><div class="tx">Il cofondatore di Google ha messo <b>82 milioni di $</b> in un comitato per affossarla. Costa meno della tassa.</div></div>
+ <div class="tcard" style="left:84px;top:790px"><div class="em">🗽</div><div class="pl">New York</div><div class="tx">Con Mamdani passa la tassa sulle <b>seconde case di lusso</b>. Il primo singolo, non l'album.</div></div>
+ <div class="tcard" style="left:551px;top:790px"><div class="em">🇫🇷</div><div class="pl">Francia</div><div class="tx">La <b>taxe Zucman</b> al 2% sopra i 100 milioni bocciata in Assemblea per il bilancio 2026: 228 a 172.</div></div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 9 THE SONG WE DIDN'T PLAY -->
+<section class="s" id="s9">
+ <div class="bg">
+  <div class="b" style="left:200px;top:150px;width:700px;height:700px;background:#1a5c3a;opacity:.8"></div>
+  <div class="b" style="left:-100px;top:1100px;width:1300px;height:450px;background:#18e0a0"></div>
+  <div class="b" style="left:300px;top:1200px;width:600px;height:200px;background:#d6ff6a"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">9/11</div>
+ <div class="c" style="top:170px;color:#b6ffd9">
+  <div style="font-family:'Inter Display';font-weight:700;font-size:44px;color:#fbf8ee">Il brano che quest'anno<br>non hai ascoltato</div>
+  <div class="h glow" style="font-size:96px;margin-top:40px;letter-spacing:-3px">Patrimoniale<br>dall'1 al 3%<br>sopra i 5,4 milioni</div>
+  <div style="font-family:'Inter Display';font-weight:700;font-size:40px;margin-top:50px;color:#fbf8ee">Durata stimata:</div>
+  <div class="h glow" style="font-size:150px;letter-spacing:-6px">13 miliardi</div>
+  <div class="h glow" style="font-size:60px">di euro all'anno</div>
+  <div style="font-size:32px;margin-top:50px;color:#fbf8ee;line-height:1.3">La pagherebbero circa 50 mila persone.<br>Una cittadina poco più piccola di Viareggio.</div>
+ </div>
+ <div class="foot">@RSTAGLIANO</div><svg class="arrow" width="330" height="40"><use href="#arr"/></svg>
+</section>
+
+<!-- 10 CLOSING -->
+<section class="s" id="s10">
+ <div class="bg" style="filter:blur(22px) saturate(1.3)">
+  <div class="ring" style="left:-200px;top:60px;width:1400px;height:700px;border-width:70px;border-color:#6a3cff;transform:rotate(14deg)"></div>
+  <div class="ring" style="left:-160px;top:130px;width:1320px;height:600px;border-width:40px;border-color:#ff3d8b;transform:rotate(14deg)"></div>
+  <div class="ring" style="left:-120px;top:190px;width:1240px;height:500px;border-width:30px;border-color:#d6ff6a;transform:rotate(14deg)"></div>
+  <div class="ring" style="left:-100px;top:900px;width:1500px;height:900px;border-width:80px;border-color:#6a3cff;transform:rotate(-16deg)"></div>
+  <div class="ring" style="left:-60px;top:970px;width:1420px;height:800px;border-width:40px;border-color:#ff3d8b;transform:rotate(-16deg)"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="top">TUTTE LE FONTI NELL'ULTIMA SLIDE</div><div class="num">10/11</div>
+ <div class="c" style="top:380px">
+  <div class="script" style="font-size:72px;transform:rotate(-4deg)">Il tuo 2027 è già pronto</div>
+  <div class="h" style="font-size:150px;margin-top:30px">Tassare<br>i milionari</div>
+  <div style="font-family:'Inter Display';font-weight:700;font-size:40px;margin-top:40px">Riccardo Staglianò · Einaudi</div>
+  <div style="font-size:34px;margin-top:60px;line-height:1.3">Mettilo in heavy rotation.<br>E manda questo carosello a chi dice<br>«la patrimoniale colpisce il ceto medio».</div>
+ </div>
+ <div class="foot">@RSTAGLIANO · #TASSAREIMILIONARI</div>
+</section>
+
+<!-- 11 SOURCES -->
+<section class="s" id="s11">
+ <div class="bg">
+  <div class="b" style="left:-200px;top:-200px;width:900px;height:700px;background:#2a1a6a"></div>
+  <div class="b" style="left:600px;top:1000px;width:800px;height:600px;background:#1a3a6a"></div>
+ </div>
+ <div class="grain"></div>
+ <div class="num">11/11</div>
+ <div style="position:absolute;left:84px;right:84px;top:150px">
+  <div class="h" style="font-size:96px;margin-bottom:50px">Fonti</div>
+  <div style="font-size:29px;line-height:1.42">
+   <p><b>2–3.</b> Forbes, World's Billionaires 2026 (patrimoni al 1° marzo 2026)</p><br>
+   <p><b>4.</b> Banca d'Italia, Conti distributivi sulla ricchezza delle famiglie, dati al IV trimestre 2025 (giugno 2026)</p><br>
+   <p><b>5.</b> Oxfam Italia, «Nel baratro della disuguaglianza», gennaio 2026</p><br>
+   <p><b>6.</b> Eumetra per Piazzapulita, novembre 2026 (68,6%) e giugno 2026 (Pd, Lega); Only Numbers per RealPolitik, novembre 2026 (12%)</p><br>
+   <p><b>7.</b> Giorgia Meloni su X, 8 novembre 2025; Open, 24 novembre 2026</p><br>
+   <p><b>8.</b> AP (Proposition 40, dati al 1° dicembre 2026); AP/ABC7, giugno 2026; New York State Budget 2026; Assemblée nationale, 31 ottobre 2025</p><br>
+   <p><b>9.</b> Proposta Oxfam Italia, in R. Staglianò, «Tassare i milionari» (Einaudi, 2026)</p>
+  </div>
+ </div>
+ <div class="foot">@RSTAGLIANO · @EINAUDIEDITORE</div>
+</section>
+
+</body></html>
