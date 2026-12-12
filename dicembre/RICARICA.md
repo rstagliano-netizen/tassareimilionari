@@ -9,3 +9,7 @@
 Dal 14 al 24 dicembre ogni giorno feriale esce una casella (animazione) su tutti i canali, al posto del contenuto del giorno.
 Spostati in `ottobre/coda_buffer.json`: Istat under 16 → 4/1/2027, «sperate di diventare milionari» → 7/1, Monopoly/storia della patrimoniale → 8/1, 80% Irpef → 12/1.
 Babbo Natale (23/12) tolto dalla coda e messo in `dicembre/sospesi_babbo_natale.json`. Se si rilancia `dicembre/src/manifest.py`, riapplicare queste date.
+
+## 12/12/2026 sera — limite Buffer (10 post programmati per canale, piano gratuito)
+Per lasciare posto alle caselle del 21–24/12, le voci da gennaio in poi sono state tolte da `ottobre/coda_buffer.json` e messe in `dicembre/sospesi_gennaio.json`: dopo il 24/12 vanno rimesse nel file, così il rabbocco serale le riprende.
+Messe in bozza su Buffer (da riprogrammare dopo il 24/12): quiz «chi l'ha detto 2» (28/12), Shafir (29/12), Palazzo Chigi (30/12), Thiel (31/12), su Instagram, LinkedIn e TikTok.
