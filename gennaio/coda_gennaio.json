@@ -222,46 +222,6 @@
    ]
   },
   {
-   "key": "gen-lap-cento-vite-li",
-   "channelId": "678e5ba1a31978b79c17b7af",
-   "service": "linkedin",
-   "dueAt": "2027-01-15T08:45:00+01:00",
-   "text": "Nel settembre 2024 Pedro Sánchez annunciò che avrebbe aumentato le tasse a chi ha in banca abbastanza denaro per vivere cento vite.\n\nDal punto di vista della comunicazione politica è una piccola lezione. In una frase identifica i destinatari, esclude il ceto medio e disinnesca l'equivoco che da decenni affossa il tema in Italia: l'idea che la patrimoniale riguardi chi ha una casa e qualche risparmio.\n\nLa proposta di Oxfam Italia si applicherebbe sopra i 5,4 milioni di patrimonio netto, circa 50 mila persone. Il 99,9% degli italiani non ne sarebbe toccato. Il problema, più che tecnico, è riuscire a dirlo.\n\n#comunicazione #politica #tassareimilionari @einaudieditore",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/rstagliano-netizen/tassareimilionari/main/gennaio/foto/g05_lap_cento_vite_foto.png",
-     "altText": "Card: Pedro Sánchez vuole alzare le tasse a chi ha in banca i soldi per vivere cento vite. I gatti si fermano a sette."
-    }
-   ]
-  },
-  {
-   "key": "gen-lap-cento-vite-ig",
-   "channelId": "67b9d5de3b85969eaf257498",
-   "service": "instagram",
-   "dueAt": "2027-01-15T13:10:00+01:00",
-   "text": "«Chi ha in banca i soldi per vivere cento vite». Pedro Sánchez ha spiegato così, nel settembre 2024, a chi avrebbe alzato le tasse.\n\nNiente aliquote, niente «rimodulazione del prelievo», niente «perequazione». Una frase, e tutti hanno capito che non si parlava di loro.\n\nCara sinistra italiana, si può fare. Costa zero e non serve nemmeno la copertura finanziaria.\n\n#sanchez #patrimoniale #tassareimilionari @einaudieditore",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/rstagliano-netizen/tassareimilionari/main/gennaio/foto/g05_lap_cento_vite_foto.png",
-     "altText": "Card: Pedro Sánchez vuole alzare le tasse a chi ha in banca i soldi per vivere cento vite. I gatti si fermano a sette."
-    }
-   ],
-   "instagramType": "post"
-  },
-  {
-   "key": "gen-lap-cento-vite-tt",
-   "channelId": "6adf14242f1f5ed648d660dd",
-   "service": "tiktok",
-   "dueAt": "2027-01-15T19:10:00+01:00",
-   "text": "Quante vite puoi vivere con quello che hai in banca? Se la risposta è «una, forse», la patrimoniale non è per te. #tasse #patrimoniale #tassareimilionari @einaudieditore",
-   "images": [
-    {
-     "url": "https://raw.githubusercontent.com/rstagliano-netizen/tassareimilionari/main/gennaio/foto/g05_lap_cento_vite_foto.png",
-     "altText": "Card: Pedro Sánchez vuole alzare le tasse a chi ha in banca i soldi per vivere cento vite. I gatti si fermano a sette."
-    }
-   ]
-  },
-  {
    "key": "gen-lap-sinner-li",
    "channelId": "678e5ba1a31978b79c17b7af",
    "service": "linkedin",
@@ -808,13 +768,6 @@
    "image": "https://raw.githubusercontent.com/rstagliano-netizen/tassareimilionari/main/gennaio/foto/g03_lap_trump_furbo_foto.png",
    "alt": "Card: accusato nel 2016 di non aver pagato le tasse federali, Trump rispose «Questo mi rende furbo».",
    "hook": "Ricorso accolto?"
-  },
-  {
-   "key": "gen-lap-cento-vite",
-   "data": "2027-01-15",
-   "image": "https://raw.githubusercontent.com/rstagliano-netizen/tassareimilionari/main/gennaio/foto/g05_lap_cento_vite_foto.png",
-   "alt": "Card: Pedro Sánchez vuole alzare le tasse a chi ha in banca i soldi per vivere cento vite. I gatti si fermano a sette.",
-   "hook": "Miao."
   },
   {
    "key": "gen-lap-sinner",
